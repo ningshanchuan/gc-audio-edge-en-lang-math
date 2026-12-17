@@ -1,0 +1,2 @@
+/* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
+LabAudioManifest({"lesson": "edge:math/compare-growth-models", "voice": "edge en-US-AvaNeural", "en": "24848c90 2c849928 2d5fe795 2d849abb 2f849de1 2f86dc78 3086de0b 3186df9e 3284a29a 32bf48d1 3384a42d 3389215b 36892614 3795f39a 477f3649 6e0ac8dd 9a5d8807 9e8c0863 9f8c09f6 a08e4a20 a17d0292 a37f444f a38e4ed9 a47d074b a58e51ff ad94e0c8 c6575650 c75757e3 c8575976 c9575b09 ca575c9c cb575e2f cc575fc2 cd576155 d057660e d15767a1 d5bc1430 d85de00a fb2fdd5f"});

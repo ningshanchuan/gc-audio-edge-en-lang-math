@@ -1,0 +1,2 @@
+/* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
+LabAudioManifest({"lesson": "edge:math/recursive-explicit-patterns", "voice": "edge en-US-AvaNeural", "en": "03a64138 0988ea7e 0b898766 0faa12ba 23b00c37 2c849928 2d849abb 2e89e1bc 2f849de1 3f29ba96 5d373d7f 70fb1d5c 99e23ca9 9b7cf920 9f7cff6c a559071b a78c168e a7e99a60 b5146c0d bfaae60d c378add2 c467b236 c6575650 c75757e3 c8575976 c9575b09 ca575c9c cb575e2f cc575fc2 cd576155 d057660e d15767a1 d785a42e da61325b deff796e f5127603 f88939c1"});

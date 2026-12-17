@@ -1,0 +1,2 @@
+/* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
+LabAudioManifest({"lesson": "edge:math/primes", "voice": "edge en-US-AvaNeural", "en": "0060d1cb 007a86dc 078c8071 0add1eb8 0b6073e9 0b898766 0d9903fa 22b00aa4 2b87c15d 2c293ad3 2d5fe795 2e7ad33d 2f89e34f 37ee323d 3a54e7ef 50e903bd 85767f9c 85d309ae 8aba2a22 98e23b16 9a5d8807 9f7951d4 a4590588 a8e99bf3 b3f8a05d b555587d b6e87447 b9486394 ba125edc beaae47a c467b236 c478af65 d885a5c1 f555a260"});

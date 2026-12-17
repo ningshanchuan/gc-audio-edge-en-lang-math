@@ -1,0 +1,2 @@
+/* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
+LabAudioManifest({"lesson": "edge:yuwen/yw-speech-studio", "voice": "edge en-US-AvaNeural", "en": "02356905 115f56d4 23b00c37 2b87c15d 2c293ad3 2e89e1bc 35a9c610 40d5dff3 440335af 4db598db 52c03963 618e6d91 6e5b23f9 783e7446 916655e6 99e23ca9 a559071b a7e99a60 b0066a66 b555587d bfaae60d c378add2 c467b236 c9c750b7 cdae6e32 d785a42e fc178fa4"});

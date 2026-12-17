@@ -1,0 +1,2 @@
+/* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
+LabAudioManifest({"lesson": "edge:yuwen/yw-west-lake-narrator-distance", "voice": "edge en-US-AvaNeural", "en": "0988ea7e 1929aadf 2b87c15d 2d5fe795 9a5d8807 a00ec577 a4b5172d b407e3cc c467b236 f5127603 fc178fa4"});

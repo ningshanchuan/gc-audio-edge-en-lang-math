@@ -1,0 +1,2 @@
+/* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
+LabAudioManifest({"lesson": "edge:yuwen/yw-interview-followups", "voice": "edge en-US-AvaNeural", "en": "02356905 03a64138 0988ea7e 0ab351f4 0b898766 0faa12ba 115f56d4 23b00c37 2e89e1bc 35a9c610 3f29ba96 40d5dff3 54700ce6 5d373d7f 618e6d91 6e5b23f9 70fb1d5c 916655e6 99e23ca9 9a5d8807 a559071b a7e99a60 b5146c0d b555587d bfaae60d c378add2 c467b236 c9c750b7 cdae6e32 d785a42e da61325b deff796e f5127603 f88939c1"});

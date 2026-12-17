@@ -1,0 +1,2 @@
+/* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
+LabAudioManifest({"lesson": "edge:math/exponential-growth-decay", "voice": "edge en-US-AvaNeural", "en": "007a86dc 0ab351f4 0b898766 2b87c15d 2d849abb 2f86dc78 32bf48d1 3795f39a 3cb6d1a1 3e0be57a 50e903bd 61c16dc2 686516a3 73c845dd 790ada2e 7ec8572e 80608568 9a5d8807 a192d7f0 a51b5d8d a8b2fde2 ad94e0c8 b407e3cc c6575650 c75757e3 c8575976 c9575b09 ca575c9c cb575e2f cc575fc2 cd576155 d057660e d15767a1 d5bc1430 d71fd81c d7795011 e5cfb518 fc178fa4"});
