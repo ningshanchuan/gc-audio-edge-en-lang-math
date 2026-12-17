@@ -1,2 +1,2 @@
 /* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
-LabAudioManifest({"lesson": "edge:yuwen/yw-mencius-three-arguments", "voice": "edge en-US-AvaNeural", "en": "0988ea7e 2b87c15d 2d5fe795 3e0be57a 9a5d8807 b407e3cc b555587d c467b236 f5127603 fc178fa4 fdd992ca"});
+LabAudioManifest({"lesson": "edge:yuwen/yw-mencius-three-arguments", "voice": "edge en-US-AvaNeural", "en": "0349bfaf 0988ea7e 2b87c15d 2bfab15f 2d5fe795 3e0be57a 4dbc00ba 81f1320f 9a5d8807 b407e3cc b555587d c467b236 d48f665a f5127603 fc178fa4 fdd992ca"});
