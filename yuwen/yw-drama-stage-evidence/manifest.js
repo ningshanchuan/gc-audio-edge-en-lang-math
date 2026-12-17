@@ -1,2 +1,2 @@
 /* stand-in recordings (Microsoft Edge voice); Serena recordings play first */
-LabAudioManifest({"lesson": "edge:yuwen/yw-drama-stage-evidence", "voice": "edge en-US-AvaNeural", "en": "007a86dc 0988ea7e 0b898766 2b87c15d 3a791911 3b9c8d30 50e903bd 8f4403af 92d06d30 9a5d8807 ad94e0c8 b407e3cc b9486394 ba125edc c467b236 f5127603 fc178fa4"});
+LabAudioManifest({"lesson": "edge:yuwen/yw-drama-stage-evidence", "voice": "edge en-US-AvaNeural", "en": "007a86dc 0988ea7e 0b898766 2b87c15d 3a791911 3b9c8d30 43ccba05 50e903bd 55f68d08 86203d15 8f4403af 92d06d30 9a5d8807 9ecf4e82 ad94e0c8 b407e3cc b9486394 ba125edc bf8cb4f3 c467b236 e7da7ca5 f5127603 f52f15d8 fc178fa4"});
